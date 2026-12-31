@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "sh.halal/mcp",
+  "title": "halal.sh: halal stock and ETF screener",
+  "description": "Halal stock and ETF screener. Ask if a stock is Shariah compliant, and see its ratios and filings.",
+  "version": "0.2.0",
+  "websiteUrl": "https://halal.sh/ai",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.halal.sh/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer <halal.sh API key>. Optional: clients that support OAuth sign in with a halal.sh account instead (discovery at /.well-known/oauth-protected-resource). Free sandbox keys cover 12 instruments; Plus unlocks the full universe.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
